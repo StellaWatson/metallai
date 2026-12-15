@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Pech simulyatori — MetallAI</title>
+<meta name="claude:search" content="Eski gazli pech simulyatori va operator pulti: gaz pechga pastdan beriladi, AI erishni aniqlab gazni kamaytiradi, qolipga quyish va issiqlik taqsimoti animatsiyasi, ultratovush sifat nazorati, gaz punkti, samaradorlik hisobi va reja. Parametrlar kiritiladi, AI tahlil qiladi va limit oshsa toʻxtatadi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><h1>Pech nazorati</h1><p>Eski gazli pech №1, Bekobod</p></div>
+<span class="pill idle" id="st"><i></i><span id="stt">Kutish</span></span>
+<div class="big"><b id="bt">25 °C</b><span id="bph">Kutish</span></div></header>
+<div class="desk">
+<main class="stage">
+<nav id="vt" class="tabs" aria-label="Boʻlimlar"></nav>
+<canvas id="sc" width="1440" height="880" role="img" aria-label="Gazli pech, gaz quvuri va pastki gorelka sxemasi"></canvas>
+<div class="pane" id="pane" hidden></div>
+<div class="ro" id="tiles"></div>
+<div><h2 class="h">Harorat va gaz sarfi</h2><canvas id="tr" width="1440" height="340"></canvas></div>
+</main>
+<aside class="rail">
+<section class="sec"><div class="acts"><button class="btn go" id="go">Ishga tushirish</button><button class="btn alt" id="rst">Qayta boshlash</button><button class="btn alt" id="pour">Qolipga quyish</button><button class="btn alt" id="batch">Partiyani tekshirish</button><button class="btn alt" id="leak">Gaz sizishi sinovi</button></div>
+<div class="opts"><label><input type="checkbox" id="ai" checked>AI avto-rejim</label><label>Tezlik <select id="sp"><option value="2">2 min/s</option><option value="5" selected>5 min/s</option><option value="15">15 min/s</option></select></label></div></section>
+<section class="sec"><h2>AI tahlili</h2><p id="sum" class="ok">Parametrlar tekshirilmoqda</p><ul id="dg"></ul><p class="note">Model: gazli pech, gaz isitgich 5.1 kW/(m³/soat), poʻlat uchun fizik issiqlik sigʻimi va yashirin erish issiqligi. Koeffitsiyentlar kombinat qiymatlari bilan almashtiriladi.</p></section>
+<section class="sec"><h2>Limit sinovi</h2><div class="acts" id="quick"></div><p class="note">Tugma parametrni limitdan oshiradi. AI tahlili va avtomatik toʻxtatish qanday ishlashini koʻring.</p></section>
+<div id="in1"></div>
+</aside>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
